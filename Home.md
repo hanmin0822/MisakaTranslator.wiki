@@ -20,7 +20,6 @@ MisakaTranslator是一款开源、高效、易用的基于Galgame/文字游戏�
 
 
 # 联系方式
-* 官网：https://misaka.galeden.cn/
 * Github主页：https://github.com/hanmin0822/MisakaTranslator
 * 唯一官方QQ交流群：1075793495（仅聊天）
 * Bug反馈及新版本内测QQ群：1032373374（仅反馈问题或进行内测体验）
